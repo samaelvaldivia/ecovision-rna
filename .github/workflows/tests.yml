@@ -1,0 +1,26 @@
+name: calidad
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener repositorio
+        uses: actions/checkout@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - name: Instalar dependencias
+        run: pip install -r requirements-dev.txt
+      - name: Verificar estructura
+        run: python scripts/check_project.py
+      - name: Analizar estilo
+        run: ruff check .
+      - name: Ejecutar pruebas
+        run: pytest
+

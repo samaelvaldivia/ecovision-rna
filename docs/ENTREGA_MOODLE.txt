@@ -1,0 +1,15 @@
+PROYECTO: EcoVision RNA - Clasificación de residuos con MobileNetV2
+ESTUDIANTE: Javier Samael Valdivia Arce
+
+Repositorio GitHub:
+https://github.com/samaelvaldivia/ecovision-rna
+
+Aplicación publicada:
+https://TU-APP.streamlit.app
+
+Video demostrativo (YouTube no listado o Google Drive):
+PEGAR_AQUÍ_EL_ENLACE
+
+Descripción breve:
+Aplicación web desarrollada en Python, TensorFlow y Streamlit. Utiliza aprendizaje por transferencia con MobileNetV2 para clasificar imágenes en cartón, metal/lata y plástico/botella. Incluye probabilidades, control de incertidumbre, métricas, pruebas automáticas y documentación técnica.
+

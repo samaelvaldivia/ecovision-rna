@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Streamlit y sistema
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+
+# Datos y artefactos temporales de entrenamiento
+data/
+training_runs/
+*.log
+
+# Modelos intermedios (el modelo final sí se versiona)
+models/checkpoints/
+models/*.h5
+models/*.tflite
+

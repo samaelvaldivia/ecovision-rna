@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si utiliza EcoVision RNA, cite este repositorio y el conjunto TrashNet."
+title: "EcoVision RNA: clasificación educativa de residuos con MobileNetV2"
+type: software
+authors:
+  - family-names: "Valdivia Arce"
+    given-names: "Javier Samael"
+version: 1.0.0
+date-released: 2026-08-25
+license: MIT
+repository-code: "https://github.com/samaelvaldivia/ecovision-rna"
+keywords:
+  - neural networks
+  - transfer learning
+  - MobileNetV2
+  - Streamlit
+  - waste classification
+
